@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>KaraPro – Karaoke. Mit dem Handy als Fernbedienung.</title>
 <meta name="claude:search" content="Landingpage für die Karaoke-App KaraPro im Stil einer modernen Produktseite. Dunkel mit grünem Lichtschein, Glas-Karten und Bildern der App auf PC und Handy, abwechselnd links und rechts. Erklärt Beitreten per Raumcode, Songsuche, Warteschlange und Countdown.">
-<meta name="description" content="KaraPro macht deinen PC zur Karaoke-Bühne. Gäste wählen ihre Songs mit dem eigenen Handy, per QR-Code oder 6-stelligem Raumcode. Ohne App.">
+<meta name="description" content="KaraPro macht deinen PC zur Karaoke-Bühne. Gäste wählen ihre Songs mit dem eigenen Handy, per QR-Code oder 6-stelligem Raumcode. Ohne App, direkt im Browser.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="KaraPro – Karaoke. Mit dem Handy als Fernbedienung.">
 <meta property="og:description" content="Der PC ist die Bühne. Jedes Handy die Fernbedienung.">
@@ -58,7 +58,13 @@ h2{font-size:clamp(38px,5.6vw,68px)}
 .nav.solid{background:rgba(0,0,0,.6);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);border-color:rgba(255,255,255,.07)}
 .nav .wrap{height:60px;display:flex;align-items:center;gap:28px}
 .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:19px;letter-spacing:-.02em}
-.brand svg{width:18px;height:21px;color:var(--green);filter:drop-shadow(0 0 8px rgba(52,229,138,.6))}
+.brand svg{width:17px;height:23px;color:#fff}
+.brand b{font-weight:700;color:var(--green)}
+.fbrand{display:inline-flex;align-items:center;gap:7px;font-weight:700;color:#eaf3ee}.fbrand svg{width:12px;height:16px;color:#fff}.fbrand b{font-weight:700;color:var(--green)}
+.screen{position:relative;width:100%;padding:clamp(6px,1vw,12px);border-radius:clamp(14px,2vw,26px);background:linear-gradient(160deg,#2a2f2d,#0c0e0d 40%,#151917);box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 80px 160px -50px rgba(52,229,138,.3),0 60px 120px -40px rgba(0,0,0,1)}
+.screen img{border-radius:clamp(8px,1.2vw,15px)}
+.screen.tab{padding:clamp(10px,1.6vw,18px);border-radius:clamp(20px,3vw,38px)}
+.screen.tab img{border-radius:clamp(10px,1.4vw,20px)}
 .nav ul{list-style:none;display:flex;gap:26px;margin-left:auto;font-size:14px;color:var(--gray)}
 .nav ul a{transition:color .2s}.nav ul a:hover{color:#fff}
 .nav .btn{min-height:36px;padding:7px 16px;font-size:14px}
@@ -212,11 +218,12 @@ footer a:hover{color:var(--text)}
 
 <nav class="nav" id="nav" aria-label="KaraPro">
   <div class="wrap">
-    <a class="brand" href="#top"><svg viewBox="30 20 196 220" aria-hidden="true"><rect x="94" y="30" width="68" height="112" rx="34" fill="currentColor"/><path d="M66 118v8a62 62 0 0 0 124 0v-8M128 188v38M98 226h60" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round"/></svg>KaraPro</a>
+    <a class="brand" href="#top"><svg viewBox="-57 -76 114 150" aria-hidden="true"><rect x="-26" y="-70" width="52" height="92" rx="26" fill="currentColor"/><path d="M-50 -4a50 50 0 0 0 100 0M0 46v22" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/></svg><span>Kara<b>Pro</b></span></a>
     <ul>
       <li><a href="#beitreten">Beitreten</a></li>
       <li><a href="#songs">Songs wählen</a></li>
       <li><a href="#buehne">Bühne</a></li>
+      <li><a href="#tablet">Tablet</a></li>
       <li><a href="#funktionen">Funktionen</a></li>
       <li><a href="#loslegen">Loslegen</a></li>
     </ul>
@@ -265,7 +272,8 @@ footer a:hover{color:var(--text)}
       <div class="txt slide">
         <span class="eyebrow grad-g">Beitreten</span>
         <h2 class="grad">Sechs Zeichen.<br>Und du bist drin.</h2>
-        <p class="lede">QR-Code scannen oder den Raumcode eintippen. Danach nur noch den Namen eingeben, fertig. Ohne App, ohne Konto, direkt im Browser.</p>
+        <p class="lede">QR-Code scannen oder den Raumcode eintippen, Namen eingeben, fertig. Ohne App, direkt im Browser.</p>
+        <ul class="ticks"><li>Jedes Handy wird einmal mit einem eigenen Schlüssel freigeschaltet</li><li>Danach merkt sich das Handy den Schlüssel</li></ul>
         <div class="code" id="code" aria-label="Beispiel-Raumcode K7P2QX"><span>K</span><span>7</span><span>P</span><span>2</span><span>Q</span><span>X</span></div>
       </div>
       <div class="media slide"><div class="phone para tilt3d"><img src="bilder/handy-code.webp" width="786" height="1704" loading="lazy" alt="Handy nach Eingabe des Raumcodes K7P2QX: Frage Wie heißt du? mit dem Namen Anna."></div></div>
@@ -292,7 +300,7 @@ footer a:hover{color:var(--text)}
         <span class="eyebrow grad-g">Warteschlange</span>
         <h2 class="grad">Jeder kennt<br>seinen Platz.</h2>
         <p class="lede">Die Warteschlange ist für alle gleich. Du siehst sofort, wann du dran bist, und kannst eigene Songs wieder entfernen.</p>
-        <ul class="ticks"><li>Oben steht, wann dein nächster Song kommt</li><li>Doppelte Songs lassen sich verhindern</li></ul>
+        <ul class="ticks"><li>Oben steht, wann dein nächster Song kommt</li><li>Lieblingssong gleich nochmal? Jederzeit möglich</li></ul>
       </div>
       <div class="media slide"><div class="phone para tilt3d"><img src="bilder/handy-warteschlange.webp" width="786" height="1704" loading="lazy" alt="Warteschlange auf dem Handy mit Platz und Namen."></div></div>
     </div>
@@ -323,6 +331,31 @@ footer a:hover{color:var(--text)}
     </div>
   </section>
 
+  <!-- 6: Bild links, Text rechts -->
+  <section class="row media-left wide-media">
+    <div class="wide row-in">
+      <div class="txt slide">
+        <span class="eyebrow grad-g">Neu dabei</span>
+        <h2 class="grad">Neu im Raum?<br>Alle sehen es.</h2>
+        <p class="lede">Tritt jemand bei, während ein Song läuft, erscheint oben kurz eine Mitteilung mit dem Namen. Ganz leise, ohne Ton, und nach fünf Sekunden wieder weg.</p>
+      </div>
+      <div class="media slide"><div class="screen para tilt3d"><img src="bilder/pc-beitritt.webp" width="1030" height="690" loading="lazy" alt="Mitteilung oben am PC: Anna ist beigetreten, darunter läuft der Song von Lena im Raum K7P2QX."></div></div>
+    </div>
+  </section>
+
+  <!-- 7: Text links, Bild rechts -->
+  <section class="row media-right wide-media" id="tablet">
+    <div class="wide row-in">
+      <div class="txt slide">
+        <span class="eyebrow grad-g">Tablet</span>
+        <h2 class="grad">Ein Code.<br>Zwei Bildschirme.</h2>
+        <p class="lede">Die Tablet-App zeigt denselben Raumcode und QR-Code wie dein Laptop. Gäste können an beiden scannen. Das Video läuft am Laptop, vom Tablet aus steuerst du mit.</p>
+        <ul class="ticks"><li>Pause, Überspringen und Lautstärke vom Sofa aus</li><li>Warteschlange und Gäste im Blick</li></ul>
+      </div>
+      <div class="media slide"><div class="screen tab para tilt3d"><img src="bilder/tablet.webp" width="2000" height="1250" loading="lazy" alt="Tablet zeigt denselben Raumcode K7P2QX mit QR-Code, den laufenden Song von Lena und die Knöpfe Pause und Überspringen."></div></div>
+    </div>
+  </section>
+
   <section class="row" id="funktionen">
     <div class="wrap">
       <div class="center">
@@ -332,7 +365,7 @@ footer a:hover{color:var(--text)}
       <div class="bento">
         <div class="tile half fade"><div class="big grad-g">Live</div><h3>Alle sind auf dem gleichen Stand.</h3><p>Wählt jemand einen Song, steht er sofort auf jedem Handy und am PC in der Warteschlange.</p></div>
         <div class="tile half fade" style="--d:.08s"><div class="big grad">Gäste</div><h3>Alle Teilnehmer im Blick.</h3><p>Am PC siehst du, wer im Raum ist, wie viele Songs jemand wartet und wie oft er schon gesungen hat. Gäste lassen sich auch entfernen.</p></div>
-        <div class="tile fade"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Tablet als Fernbedienung.</h3><p>Pause, Lautstärke, Reihenfolge und Gäste, bequem vom Sofa.</p></div>
+        <div class="tile fade"><div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Einfach für Gäste.</h3><p>Am Handy wählen Gäste nur Songs. Pause und Lautstärke bleiben am PC oder Tablet.</p></div>
         <div class="tile fade" style="--d:.08s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg></div><h3>Eigene Favoriten.</h3><p>Lieblingssongs bleiben auf deinem Handy gespeichert.</p></div>
         <div class="tile fade" style="--d:.16s"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>Drei Sprachen.</h3><p>Jeder Gast wählt seine eigene.</p><div class="langs"><span>Deutsch</span><span>English</span><span>Tiếng Việt</span></div></div>
       </div>
@@ -344,13 +377,13 @@ footer a:hover{color:var(--text)}
       <div class="center">
         <span class="eyebrow grad-g fade">Loslegen</span>
         <h2 class="grad fade" style="--d:.06s">Was brauchst du?</h2>
-        <p class="lede fade" style="--d:.12s;margin-inline:auto">Gäste brauchen nichts. Wer den Abend veranstaltet, richtet KaraPro einmal am PC ein.</p>
+        <p class="lede fade" style="--d:.12s;margin-inline:auto">Gäste brauchen nur ihr Handy. Wer den Abend veranstaltet, richtet KaraPro einmal am PC ein.</p>
       </div>
       <div class="cards">
         <div class="tile main fade">
           <div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
           <h3>Mitsingen</h3>
-          <p>QR-Code am Bildschirm scannen oder den Raumcode eingeben.</p>
+          <p>QR-Code am Bildschirm scannen oder den Raumcode eingeben. Beim ersten Mal einmal den Schlüssel eingeben.</p>
           <a class="btn" href="https://vnhngy.github.io/karaoke/?j=1">Raum beitreten</a>
         </div>
         <div class="tile fade" style="--d:.08s">
@@ -362,10 +395,10 @@ footer a:hover{color:var(--text)}
         </div>
         <div class="tile fade" style="--d:.16s">
           <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
-          <h3>Fernbedienung</h3>
-          <p>Die Bühne vom Tablet steuern. Anmelden mit demselben Schlüssel wie am PC.</p>
+          <h3>Tablet</h3>
+          <p>Zeigt denselben Raumcode wie der Laptop und steuert mit. Anmelden mit demselben Schlüssel wie am PC.</p>
           <a class="btn glass" href="https://vnhngy.github.io/karaoke/?remote=1">Fernbedienung öffnen</a>
-          <small>Android-App: <a href="https://github.com/vnhngy/karaoke/releases/download/remote-2/KaraPro-Remote.apk">KaraPro-Remote.apk</a></small>
+          <small>Android-Apps: <a href="https://github.com/vnhngy/karaoke/releases/download/remote-5/KaraPro.apk">KaraPro</a> · <a href="https://github.com/vnhngy/karaoke/releases/download/remote-5/KaraPro-Remote.apk">KaraPro Remote</a></small>
         </div>
       </div>
     </div>
@@ -386,7 +419,7 @@ footer a:hover{color:var(--text)}
 
 <footer>
   <div class="wrap">
-    <span>KaraPro. Videos kommen von YouTube.</span>
+    <span><span class="fbrand"><svg viewBox="-57 -76 114 150" aria-hidden="true"><rect x="-26" y="-70" width="52" height="92" rx="26" fill="currentColor"/><path d="M-50 -4a50 50 0 0 0 100 0M0 46v22" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/></svg><span>Kara<b>Pro</b></span></span> · Videos kommen von YouTube.</span>
     <nav aria-label="Fußzeile">
       <a href="https://vnhngy.github.io/karaoke/?j=1">Beitreten</a>
       <a href="https://vnhngy.github.io/karaoke/">App starten</a>
