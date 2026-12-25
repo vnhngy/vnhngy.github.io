@@ -590,8 +590,8 @@ figcaption b{display:block;color:var(--green);font-weight:600;font-size:12px;let
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
   // Laufband mit Songtiteln (doppelt, damit es endlos läuft)
-  const songs1 = ['Bohemian Rhapsody', 'Atemlos durch die Nacht', 'Dancing Queen', 'Shallow', 'Mr. Brightside', '99 Luftballons'];
-  const songs2 = ['I Want It That Way', "Don't Stop Me Now", 'Ich war noch niemals in New York', 'Livin\u2019 on a Prayer', 'Wonderwall', 'Skandal im Sperrbezirk'];
+  const songs1 = ['Diễm Xưa', 'Nơi Này Có Anh', 'Phố Xa', 'Hạ Trắng', 'Duyên Phận', 'Lạc Trôi', 'Âm Thầm Bên Em', 'Chạy Ngay Đi'];
+  const songs2 = ['Biển Nhớ', 'Họa Mi Tóc Nâu', 'Một Cõi Đi Về', 'Người Hãy Quên Em Đi', 'Cát Bụi', 'Nối Vòng Tay Lớn', 'Hoa Vàng Mấy Độ'];
   const fill = (el, list, hi) => { const h = list.map((s, i) => `<span class="${i === hi ? 'on' : ''}">${s}</span>`).join(''); el.innerHTML = h + h; };
   fill($('#m1'), songs1, 1); fill($('#m2'), songs2, 3);
 
