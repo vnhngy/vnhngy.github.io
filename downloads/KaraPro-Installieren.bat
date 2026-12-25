@@ -20,7 +20,7 @@ curl.exe -s -L -o "%KDIR%\karapro-2.ico" "https://vnhngy.github.io/karaoke/karao
 if not exist "%KDIR%\karapro-2.ico" powershell -NoProfile -Command "try { Invoke-WebRequest -UseBasicParsing 'https://vnhngy.github.io/karaoke/karaoke.ico?v=2' -OutFile $env:KDIR'\karapro-2.ico' } catch {}"
 set "KICON=%KDIR%\karapro-2.ico"
 if not exist "%KICON%" set "KICON=%CH%"
-set "KARGS=--app=https://vnhngy.github.io/karaoke/?app=1 --user-data-dir="%LocalAppData%\KaraokeChrome" --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --window-size=1440,880"
+set "KARGS=--app=https://vnhngy.github.io/karaoke/?app=1 --user-data-dir="%LocalAppData%\KaraokeChrome" --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --window-size=1440,880 --start-fullscreen"
 echo Lege Verknuepfungen an ...
 rem Die Windows-App legt ihr Symbol auch als "KaraPro" ab. Damit man beide unterscheiden kann:
 rem Chrome-Fenster = "KaraPro ohne Werbung", Windows-App = "KaraPro Windows-App (mit Werbung)".
@@ -41,5 +41,5 @@ echo Fertig! Auf dem Desktop und im Startmenue gibt es jetzt "KaraPro ohne Werbu
 echo Beim ersten Start: Einstellungen oeffnen, "Bei YouTube anmelden" klicken und mit Premium anmelden.
 echo Die Anmeldung bleibt danach gespeichert.
 echo.
-start "" "%CH%" --app=https://vnhngy.github.io/karaoke/?app=1 --user-data-dir="%LocalAppData%\KaraokeChrome" --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --window-size=1440,880
+start "" "%CH%" --app=https://vnhngy.github.io/karaoke/?app=1 --user-data-dir="%LocalAppData%\KaraokeChrome" --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --window-size=1440,880 --start-fullscreen
 timeout /t 8 >nul
